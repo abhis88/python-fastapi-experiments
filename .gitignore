@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+fastapi-venv/
+venv/
+.venv/
+
+# Environment / secrets
+.env
+.env.*
+
+# Tooling
+.claude/settings.local.json
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.claude
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
